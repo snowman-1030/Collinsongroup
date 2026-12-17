@@ -1,0 +1,30 @@
+{
+  "name": "activity-forecast-service",
+  "version": "0.1.0",
+  "description": "Ranks the next 7 days for skiing, surfing and sightseeing using Open-Meteo data",
+  "main": "dist/src/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "start": "node dist/src/index.js",
+    "dev": "tsx watch src/index.ts",
+    "pretest": "npm run build",
+    "test": "node --test"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "graphql": "^16.15.0",
+    "graphql-yoga": "^5.24.6"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=18.17"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/node": "^18.19.130",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3"
+  }
+}
